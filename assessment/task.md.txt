@@ -1,0 +1,74 @@
+YOUR TASK ANALYSE THE CODE IN THE FOLDER AND WITHOUT MAKING IT TOO COMPLEX - AI GENERATED OBVIOUS - ADJUST THE CODE ACCORDINGLY BASED ON THIS - 
+
+
+Task 2 – Location (GPS)
+
+Sensor used
+
+Location (GPS)
+
+Data recorded
+
+* Latitude
+* Longitude
+* Altitude
+
+Recording duration
+
+10 seconds
+
+Output file
+
+CSV exported from Phyphox
+
+⸻
+
+Data collection steps
+
+1. Open Phyphox.
+2. Select Location (GPS).
+3. Press Start recording.
+4. Move for 10 seconds.
+5. Press Stop recording.
+6. Select Actions → Export data → CSV.
+7. Transfer the CSV file to your computer.
+8. Remove any extra columns so only the required data remains:
+    * Time
+    * Longitude
+    * Latitude
+    * Altitude
+9. Save the cleaned file in CSV format.
+
+⸻
+
+Data analysis requirements (on computer)
+
+Using Python, MATLAB, or C++:
+
+Common requirements
+
+* Read the CSV file.
+* Use the recorded time data for all calculations.
+* Calculate distance travelled as a function of time.
+* Generate clear, correctly labelled plots.
+* Include proper code comments explaining key steps and reasoning.
+
+Task-specific analysis
+
+Using Latitude, Longitude, and Altitude:
+
+* Convert GPS coordinates into distances travelled in each direction.
+* Calculate distance travelled over time:
+    * East/West direction (Longitude)
+    * North/South direction (Latitude)
+    * Vertical direction (Altitude)
+* Plot distance vs time for each direction.
+
+Submission requirements
+
+Include:
+
+* The cleaned CSV dataset
+* The code file
+* The generated plots/graphs
+* Final results in the engineering report
